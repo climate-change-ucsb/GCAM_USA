@@ -28,10 +28,10 @@ def pathGen(fn):
         else:
             path.pop()
             
-share_path='/Users/hy4174/Documents/gcam-v6.0/input/' 
+share_path='/Users/hy4174/Documents/gcam-v8.2/input/' 
 #%% itc base file generation
 
-itc_base_path='gcamdata/xml/elec_segments_water_USA_new.xml'
+itc_base_path='gcamdata/xml/elec_segments_water_USA.xml'
 #base file
 tree_itc_base = ET.parse(share_path + itc_base_path)
 root_itc_base = tree_itc_base.getroot()
